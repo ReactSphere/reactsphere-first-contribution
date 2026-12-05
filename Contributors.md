@@ -23,7 +23,7 @@ If your name is below — congratulations! 🎉
 * [Vikramaditya Gorai](https://github.com/Vikramaditya-01)
 * [Mubashir Iqbal](https://github.com/mubshr07)
 * [Shah Arif](https://github.com/Shatix)
-* [Happiness Mhlongo](https://github.com/your-username)
+* [Happiness Mhlongo](https://github.com/Happiness549)
 
 
 ---
